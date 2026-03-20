@@ -1,0 +1,2152 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vijfsterrenhuis Bouw | Ramen en deuren van topkwaliteit</title>
+  <meta name="description" content="Vijfsterrenhuis Bouw levert hoogwaardige PVC ramen, voordeuren en aluminium deuren uit Polen. Vakwerk, sterke profielen en professionele montage in Nederland." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0b0b0d;
+      --bg-soft:#111114;
+      --bg-card:#151519;
+      --bg-card-2:#1b1b20;
+      --line:rgba(255,255,255,.08);
+      --line-strong:rgba(255,255,255,.14);
+      --text:#f5f5f7;
+      --muted:#b3b3bd;
+      --muted-2:#8c8c96;
+      --red:#f5282f;
+      --red-2:#ff4349;
+      --red-3:#ff7a7e;
+      --white:#ffffff;
+      --shadow:0 25px 80px rgba(0,0,0,.35);
+      --shadow-strong:0 35px 120px rgba(0,0,0,.55);
+      --radius:26px;
+      --radius-sm:18px;
+      --max:1280px;
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    html{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Inter',sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(245,40,47,.12), transparent 30%),
+        radial-gradient(circle at 85% 15%, rgba(255,255,255,.05), transparent 22%),
+        linear-gradient(180deg, #070708 0%, #0b0b0d 45%, #101014 100%);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background-image:
+        linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+      background-size:42px 42px;
+      mask-image:linear-gradient(to bottom, rgba(0,0,0,.45), rgba(0,0,0,0));
+      pointer-events:none;
+      z-index:0;
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    img{
+      display:block;
+      max-width:100%;
+    }
+
+    .container{
+      width:min(92%, var(--max));
+      margin:0 auto;
+      position:relative;
+      z-index:1;
+    }
+
+    .section{
+      padding:110px 0;
+      position:relative;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      font-size:12px;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      color:var(--muted);
+      margin-bottom:18px;
+    }
+
+    .eyebrow::before{
+      content:"";
+      width:42px;
+      height:1px;
+      background:linear-gradient(90deg, var(--red), transparent);
+    }
+
+    .section-head{
+      display:flex;
+      justify-content:space-between;
+      gap:40px;
+      align-items:end;
+      margin-bottom:44px;
+      flex-wrap:wrap;
+    }
+
+    .section-head h2{
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(2.4rem, 5vw, 4.6rem);
+      line-height:.95;
+      font-weight:700;
+      max-width:700px;
+      letter-spacing:-.03em;
+    }
+
+    .section-head p{
+      max-width:500px;
+      color:var(--muted);
+      font-size:1.02rem;
+      line-height:1.8;
+    }
+
+    /* NAV */
+    .site-header{
+      position:sticky;
+      top:0;
+      z-index:50;
+      backdrop-filter:blur(16px);
+      background:rgba(8,8,10,.62);
+      border-bottom:1px solid rgba(255,255,255,.05);
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      min-height:82px;
+      gap:24px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:16px;
+    }
+
+    .brand-badge{
+      width:54px;
+      height:54px;
+      border-radius:16px;
+      overflow:hidden;
+      background:#ececec;
+      display:grid;
+      place-items:center;
+      box-shadow:var(--shadow);
+      flex-shrink:0;
+    }
+
+    .brand-badge img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .brand-text strong{
+      display:block;
+      font-size:1rem;
+      font-weight:800;
+      letter-spacing:.04em;
+      text-transform:uppercase;
+      color:var(--white);
+    }
+
+    .brand-text span{
+      display:block;
+      font-size:.8rem;
+      color:var(--muted);
+      margin-top:3px;
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:28px;
+      list-style:none;
+    }
+
+    .nav-links a{
+      font-size:.94rem;
+      color:#d8d8df;
+      transition:.25s ease;
+      position:relative;
+    }
+
+    .nav-links a::after{
+      content:"";
+      position:absolute;
+      left:0;
+      bottom:-7px;
+      width:0;
+      height:1px;
+      background:var(--red);
+      transition:.25s ease;
+    }
+
+    .nav-links a:hover{
+      color:#fff;
+    }
+
+    .nav-links a:hover::after{
+      width:100%;
+    }
+
+    .nav-actions{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      min-height:56px;
+      padding:0 24px;
+      border-radius:999px;
+      font-weight:700;
+      font-size:.96rem;
+      transition:.3s ease;
+      border:1px solid transparent;
+      cursor:pointer;
+      white-space:nowrap;
+    }
+
+    .btn-primary{
+      background:linear-gradient(135deg, var(--red), var(--red-2));
+      color:#fff;
+      box-shadow:0 16px 40px rgba(245,40,47,.24);
+    }
+
+    .btn-primary:hover{
+      transform:translateY(-2px);
+      box-shadow:0 22px 55px rgba(245,40,47,.34);
+    }
+
+    .btn-secondary{
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.02);
+      color:#fff;
+    }
+
+    .btn-secondary:hover{
+      border-color:rgba(255,255,255,.25);
+      background:rgba(255,255,255,.05);
+    }
+
+    .menu-toggle{
+      display:none;
+      width:48px;
+      height:48px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.03);
+      color:#fff;
+      cursor:pointer;
+      font-size:1.1rem;
+    }
+
+    /* HERO */
+    .hero{
+      padding:72px 0 50px;
+      position:relative;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:34px;
+      align-items:stretch;
+    }
+
+    .hero-left{
+      position:relative;
+      padding:54px;
+      border-radius:32px;
+      overflow:hidden;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)),
+        linear-gradient(135deg, rgba(245,40,47,.09), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow-strong);
+      min-height:720px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      isolation:isolate;
+    }
+
+    .hero-left::before{
+      content:"";
+      position:absolute;
+      inset:auto -10% -25% auto;
+      width:420px;
+      height:420px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(245,40,47,.28), transparent 65%);
+      filter:blur(20px);
+      z-index:-1;
+    }
+
+    .hero-left::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(115deg, rgba(255,255,255,.07), transparent 30%),
+        linear-gradient(180deg, transparent 55%, rgba(0,0,0,.16) 100%);
+      pointer-events:none;
+    }
+
+    .hero-top{
+      max-width:760px;
+    }
+
+    .hero-title{
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(3.4rem, 7vw, 7rem);
+      line-height:.9;
+      font-weight:700;
+      letter-spacing:-.05em;
+      margin-bottom:24px;
+    }
+
+    .hero-title .accent{
+      color:var(--red-2);
+    }
+
+    .hero-text{
+      max-width:640px;
+      font-size:1.06rem;
+      color:#d7d7de;
+      line-height:1.9;
+      margin-bottom:34px;
+    }
+
+    .hero-cta{
+      display:flex;
+      gap:16px;
+      flex-wrap:wrap;
+      margin-bottom:34px;
+    }
+
+    .hero-points{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0,1fr));
+      gap:14px;
+      max-width:760px;
+    }
+
+    .hero-point{
+      padding:18px 18px;
+      border-radius:18px;
+      background:rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.08);
+      backdrop-filter:blur(12px);
+    }
+
+    .hero-point strong{
+      display:block;
+      font-size:1rem;
+      margin-bottom:6px;
+    }
+
+    .hero-point span{
+      font-size:.9rem;
+      color:var(--muted);
+      line-height:1.6;
+    }
+
+    .hero-bottom{
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:16px;
+      align-items:end;
+    }
+
+    .hero-mini-card{
+      padding:20px 22px;
+      border-radius:22px;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.08);
+      backdrop-filter:blur(12px);
+      max-width:430px;
+    }
+
+    .hero-mini-card small{
+      display:block;
+      color:var(--muted);
+      margin-bottom:8px;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      font-size:.72rem;
+    }
+
+    .hero-mini-card p{
+      color:#ebebf0;
+      font-size:1rem;
+      line-height:1.75;
+    }
+
+    .hero-stat-band{
+      display:grid;
+      grid-template-columns:repeat(3, 1fr);
+      gap:12px;
+    }
+
+    .hero-stat{
+      padding:18px 16px;
+      border-radius:18px;
+      background:rgba(0,0,0,.28);
+      border:1px solid rgba(255,255,255,.08);
+      text-align:center;
+    }
+
+    .hero-stat strong{
+      display:block;
+      font-size:1.8rem;
+      font-weight:800;
+      color:#fff;
+      margin-bottom:3px;
+    }
+
+    .hero-stat span{
+      font-size:.82rem;
+      color:var(--muted);
+    }
+
+    .hero-right{
+      display:grid;
+      grid-template-rows:1.15fr .85fr;
+      gap:20px;
+    }
+
+    .hero-visual-main{
+      position:relative;
+      border-radius:32px;
+      overflow:hidden;
+      min-height:430px;
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+      background:#161616;
+    }
+
+    .hero-visual-main img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      filter:contrast(1.02) saturate(1.03);
+    }
+
+    .hero-visual-main::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,.08), rgba(0,0,0,.38)),
+        linear-gradient(130deg, rgba(245,40,47,.16), transparent 45%);
+      pointer-events:none;
+    }
+
+    .floating-label{
+      position:absolute;
+      left:24px;
+      bottom:24px;
+      padding:16px 18px;
+      border-radius:18px;
+      background:rgba(13,13,16,.74);
+      border:1px solid rgba(255,255,255,.12);
+      backdrop-filter:blur(12px);
+      max-width:260px;
+    }
+
+    .floating-label strong{
+      display:block;
+      font-size:1rem;
+      margin-bottom:6px;
+    }
+
+    .floating-label span{
+      color:var(--muted);
+      font-size:.92rem;
+      line-height:1.6;
+    }
+
+    .hero-visual-bottom{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:20px;
+    }
+
+    .info-card,
+    .contact-card{
+      border-radius:28px;
+      padding:26px;
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.025));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+      min-height:240px;
+    }
+
+    .info-card h3,
+    .contact-card h3{
+      font-size:1.18rem;
+      margin-bottom:16px;
+    }
+
+    .info-list{
+      display:grid;
+      gap:12px;
+      list-style:none;
+    }
+
+    .info-list li{
+      padding-left:18px;
+      position:relative;
+      color:#dfdfe5;
+      line-height:1.7;
+    }
+
+    .info-list li::before{
+      content:"";
+      position:absolute;
+      left:0;
+      top:.72em;
+      width:7px;
+      height:7px;
+      border-radius:50%;
+      background:var(--red);
+      box-shadow:0 0 0 7px rgba(245,40,47,.12);
+    }
+
+    .contact-lines{
+      display:grid;
+      gap:14px;
+      margin-top:10px;
+    }
+
+    .contact-line{
+      padding:14px 16px;
+      background:rgba(255,255,255,.03);
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.07);
+    }
+
+    .contact-line span{
+      display:block;
+      color:var(--muted);
+      font-size:.78rem;
+      text-transform:uppercase;
+      letter-spacing:.12em;
+      margin-bottom:6px;
+    }
+
+    .contact-line strong{
+      display:block;
+      font-size:1rem;
+      color:#fff;
+      line-height:1.5;
+      word-break:break-word;
+    }
+
+    /* TRUST BAR */
+    .trust-bar{
+      padding:26px 0 10px;
+    }
+
+    .trust-wrap{
+      display:grid;
+      grid-template-columns:repeat(4, 1fr);
+      gap:18px;
+    }
+
+    .trust-item{
+      padding:20px 22px;
+      border-radius:22px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+      color:#ececf1;
+    }
+
+    .trust-item strong{
+      display:block;
+      font-size:1.1rem;
+      margin-bottom:6px;
+    }
+
+    .trust-item span{
+      color:var(--muted);
+      line-height:1.65;
+      font-size:.93rem;
+    }
+
+    /* SERVICES */
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(12, 1fr);
+      gap:20px;
+    }
+
+    .service-card{
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:30px;
+      padding:34px 30px;
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .service-card::after{
+      content:"";
+      position:absolute;
+      right:-50px;
+      top:-50px;
+      width:180px;
+      height:180px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(245,40,47,.18), transparent 65%);
+      pointer-events:none;
+    }
+
+    .service-card.large{
+      grid-column:span 6;
+      min-height:320px;
+    }
+
+    .service-card.small{
+      grid-column:span 3;
+      min-height:320px;
+    }
+
+    .service-number{
+      font-size:.8rem;
+      color:var(--red-3);
+      letter-spacing:.16em;
+      text-transform:uppercase;
+      margin-bottom:16px;
+      display:inline-block;
+    }
+
+    .service-card h3{
+      font-size:1.5rem;
+      line-height:1.15;
+      margin-bottom:16px;
+    }
+
+    .service-card p{
+      color:var(--muted);
+      line-height:1.9;
+      font-size:.98rem;
+      max-width:500px;
+    }
+
+    .service-tags{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:22px;
+    }
+
+    .service-tags span{
+      padding:10px 14px;
+      border-radius:999px;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.08);
+      font-size:.83rem;
+      color:#ececf1;
+    }
+
+    /* PROCESS */
+    .process-wrap{
+      display:grid;
+      grid-template-columns:1fr 1.1fr;
+      gap:30px;
+      align-items:start;
+    }
+
+    .process-intro{
+      padding:34px;
+      border-radius:30px;
+      background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+      position:sticky;
+      top:110px;
+    }
+
+    .process-intro h3{
+      font-family:'Cormorant Garamond', serif;
+      font-size:3rem;
+      line-height:.95;
+      margin-bottom:20px;
+    }
+
+    .process-intro p{
+      color:var(--muted);
+      line-height:1.9;
+      margin-bottom:24px;
+    }
+
+    .process-list{
+      display:grid;
+      gap:18px;
+    }
+
+    .process-step{
+      display:grid;
+      grid-template-columns:auto 1fr;
+      gap:18px;
+      padding:24px;
+      border-radius:26px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.07);
+      box-shadow:var(--shadow);
+    }
+
+    .step-num{
+      width:54px;
+      height:54px;
+      border-radius:18px;
+      display:grid;
+      place-items:center;
+      font-weight:800;
+      background:linear-gradient(135deg, var(--red), var(--red-2));
+      color:#fff;
+      box-shadow:0 18px 30px rgba(245,40,47,.24);
+    }
+
+    .process-step h4{
+      font-size:1.18rem;
+      margin-bottom:8px;
+    }
+
+    .process-step p{
+      color:var(--muted);
+      line-height:1.85;
+      font-size:.97rem;
+    }
+
+    /* GALLERY */
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:1.1fr .9fr .9fr;
+      gap:20px;
+      grid-auto-rows:280px;
+    }
+
+    .gallery-item{
+      position:relative;
+      border-radius:28px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+      background:#141417;
+    }
+
+    .gallery-item.large{
+      grid-row:span 2;
+    }
+
+    .gallery-item img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .8s ease;
+    }
+
+    .gallery-item:hover img{
+      transform:scale(1.05);
+    }
+
+    .gallery-item::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg, rgba(0,0,0,.06), rgba(0,0,0,.42));
+      pointer-events:none;
+    }
+
+    .gallery-caption{
+      position:absolute;
+      left:22px;
+      right:22px;
+      bottom:20px;
+      z-index:2;
+      padding:14px 16px;
+      border-radius:18px;
+      background:rgba(10,10,12,.64);
+      border:1px solid rgba(255,255,255,.10);
+      backdrop-filter:blur(12px);
+    }
+
+    .gallery-caption strong{
+      display:block;
+      font-size:1rem;
+      margin-bottom:5px;
+    }
+
+    .gallery-caption span{
+      display:block;
+      color:var(--muted);
+      font-size:.9rem;
+      line-height:1.6;
+    }
+
+    /* WHY */
+    .why-grid{
+      display:grid;
+      grid-template-columns:repeat(4, 1fr);
+      gap:18px;
+    }
+
+    .why-card{
+      padding:30px 26px;
+      border-radius:26px;
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+      min-height:260px;
+    }
+
+    .why-icon{
+      width:58px;
+      height:58px;
+      border-radius:18px;
+      display:grid;
+      place-items:center;
+      margin-bottom:18px;
+      background:rgba(245,40,47,.14);
+      border:1px solid rgba(245,40,47,.25);
+      color:#fff;
+      font-weight:800;
+      font-size:1.05rem;
+    }
+
+    .why-card h3{
+      font-size:1.18rem;
+      margin-bottom:10px;
+    }
+
+    .why-card p{
+      color:var(--muted);
+      line-height:1.85;
+      font-size:.96rem;
+    }
+
+    /* TESTIMONIALS */
+    .testimonials-wrap{
+      display:grid;
+      grid-template-columns:.9fr 1.1fr;
+      gap:24px;
+      align-items:start;
+    }
+
+    .rating-panel{
+      padding:36px;
+      border-radius:30px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02)),
+        linear-gradient(135deg, rgba(245,40,47,.10), transparent 45%);
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+      position:sticky;
+      top:110px;
+    }
+
+    .rating-panel h3{
+      font-family:'Cormorant Garamond', serif;
+      font-size:3rem;
+      line-height:.95;
+      margin-bottom:16px;
+    }
+
+    .rating-score{
+      font-size:4.5rem;
+      line-height:1;
+      font-weight:900;
+      color:#fff;
+      margin:14px 0 8px;
+    }
+
+    .stars{
+      color:var(--red-2);
+      letter-spacing:.2em;
+      margin-bottom:16px;
+      font-size:1.05rem;
+    }
+
+    .rating-panel p{
+      color:var(--muted);
+      line-height:1.9;
+    }
+
+    .review-list{
+      display:grid;
+      gap:18px;
+    }
+
+    .review{
+      padding:28px 28px;
+      border-radius:26px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.07);
+      box-shadow:var(--shadow);
+    }
+
+    .review-top{
+      display:flex;
+      justify-content:space-between;
+      gap:20px;
+      align-items:center;
+      margin-bottom:14px;
+      flex-wrap:wrap;
+    }
+
+    .review-author strong{
+      display:block;
+      font-size:1rem;
+      margin-bottom:4px;
+    }
+
+    .review-author span{
+      color:var(--muted);
+      font-size:.9rem;
+    }
+
+    .review .stars{
+      margin-bottom:0;
+      font-size:.92rem;
+    }
+
+    .review p{
+      color:#e1e1e8;
+      line-height:1.9;
+      font-size:.97rem;
+    }
+
+    /* CTA */
+    .cta-wrap{
+      position:relative;
+      overflow:hidden;
+      border-radius:34px;
+      padding:54px;
+      background:
+        linear-gradient(135deg, rgba(245,40,47,.16), rgba(255,255,255,.03)),
+        linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.09);
+      box-shadow:var(--shadow-strong);
+    }
+
+    .cta-wrap::before{
+      content:"";
+      position:absolute;
+      width:440px;
+      height:440px;
+      right:-100px;
+      top:-160px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(255,255,255,.08), transparent 60%);
+      pointer-events:none;
+    }
+
+    .cta-grid{
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:28px;
+      align-items:center;
+      position:relative;
+      z-index:1;
+    }
+
+    .cta-copy h2{
+      font-family:'Cormorant Garamond', serif;
+      font-size:clamp(2.7rem, 5vw, 4.8rem);
+      line-height:.92;
+      margin-bottom:18px;
+      max-width:760px;
+    }
+
+    .cta-copy p{
+      max-width:660px;
+      color:#e1e1e8;
+      line-height:1.9;
+      font-size:1.02rem;
+    }
+
+    .cta-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:14px;
+      margin-top:28px;
+    }
+
+    .cta-box{
+      padding:24px;
+      border-radius:28px;
+      background:rgba(10,10,12,.34);
+      border:1px solid rgba(255,255,255,.10);
+      backdrop-filter:blur(12px);
+    }
+
+    .cta-box h3{
+      font-size:1.12rem;
+      margin-bottom:14px;
+    }
+
+    .cta-box ul{
+      display:grid;
+      gap:12px;
+      list-style:none;
+    }
+
+    .cta-box li{
+      color:#efeff5;
+      line-height:1.7;
+      padding-left:18px;
+      position:relative;
+    }
+
+    .cta-box li::before{
+      content:"";
+      width:7px;
+      height:7px;
+      border-radius:50%;
+      position:absolute;
+      left:0;
+      top:.7em;
+      background:var(--red);
+      box-shadow:0 0 0 7px rgba(245,40,47,.14);
+    }
+
+    /* CONTACT */
+    .contact-grid{
+      display:grid;
+      grid-template-columns:.95fr 1.05fr;
+      gap:24px;
+      align-items:stretch;
+    }
+
+    .contact-panel,
+    .contact-form-shell{
+      border-radius:30px;
+      padding:34px;
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:var(--shadow);
+    }
+
+    .contact-panel h3,
+    .contact-form-shell h3{
+      font-size:1.5rem;
+      margin-bottom:18px;
+    }
+
+    .contact-panel p{
+      color:var(--muted);
+      line-height:1.9;
+      margin-bottom:24px;
+      max-width:520px;
+    }
+
+    .contact-cards{
+      display:grid;
+      gap:16px;
+    }
+
+    .contact-card-item{
+      padding:18px 20px;
+      border-radius:20px;
+      background:rgba(255,255,255,.03);
+      border:1px solid rgba(255,255,255,.06);
+    }
+
+    .contact-card-item span{
+      display:block;
+      color:var(--muted);
+      font-size:.78rem;
+      text-transform:uppercase;
+      letter-spacing:.12em;
+      margin-bottom:8px;
+    }
+
+    .contact-card-item strong{
+      display:block;
+      color:#fff;
+      line-height:1.65;
+      font-size:1rem;
+    }
+
+    .contact-note{
+      margin-top:22px;
+      padding:18px 20px;
+      border-radius:20px;
+      background:rgba(245,40,47,.08);
+      border:1px solid rgba(245,40,47,.18);
+      color:#f3f3f7;
+      line-height:1.75;
+      font-size:.95rem;
+    }
+
+    .contact-form{
+      display:grid;
+      gap:16px;
+    }
+
+    .form-row{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:16px;
+    }
+
+    .field{
+      display:grid;
+      gap:8px;
+    }
+
+    .field label{
+      font-size:.84rem;
+      color:var(--muted);
+      letter-spacing:.04em;
+    }
+
+    .field input,
+    .field textarea{
+      width:100%;
+      border:none;
+      outline:none;
+      border-radius:18px;
+      padding:18px 18px;
+      background:rgba(255,255,255,.035);
+      border:1px solid rgba(255,255,255,.08);
+      color:#fff;
+      font-size:1rem;
+      transition:.25s ease;
+    }
+
+    .field input:focus,
+    .field textarea:focus{
+      border-color:rgba(245,40,47,.45);
+      box-shadow:0 0 0 4px rgba(245,40,47,.10);
+    }
+
+    .field textarea{
+      min-height:170px;
+      resize:vertical;
+    }
+
+    .form-submit{
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      gap:14px;
+      margin-top:4px;
+    }
+
+    .form-status{
+      color:var(--muted);
+      font-size:.92rem;
+    }
+
+    /* FOOTER */
+    .footer{
+      padding:34px 0 54px;
+    }
+
+    .footer-wrap{
+      display:flex;
+      justify-content:space-between;
+      gap:24px;
+      align-items:center;
+      flex-wrap:wrap;
+      padding-top:26px;
+      border-top:1px solid rgba(255,255,255,.08);
+    }
+
+    .footer-brand{
+      display:flex;
+      align-items:center;
+      gap:14px;
+    }
+
+    .footer-brand .brand-badge{
+      width:46px;
+      height:46px;
+      border-radius:14px;
+    }
+
+    .footer-text{
+      color:var(--muted);
+      font-size:.92rem;
+      line-height:1.7;
+    }
+
+    .footer-links{
+      display:flex;
+      flex-wrap:wrap;
+      gap:20px;
+      color:#dedee4;
+      font-size:.92rem;
+    }
+
+    /* REVEAL */
+    .reveal{
+      opacity:0;
+      transform:translateY(38px);
+      transition:opacity .8s ease, transform .8s ease;
+    }
+
+    .reveal.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1180px){
+      .hero-grid,
+      .process-wrap,
+      .testimonials-wrap,
+      .cta-grid,
+      .contact-grid{
+        grid-template-columns:1fr;
+      }
+
+      .hero-left{
+        min-height:auto;
+      }
+
+      .hero-right{
+        grid-template-rows:auto;
+      }
+
+      .rating-panel,
+      .process-intro{
+        position:relative;
+        top:auto;
+      }
+
+      .why-grid{
+        grid-template-columns:repeat(2, 1fr);
+      }
+
+      .trust-wrap{
+        grid-template-columns:repeat(2, 1fr);
+      }
+
+      .gallery-grid{
+        grid-template-columns:1fr 1fr;
+      }
+    }
+
+    @media (max-width: 980px){
+      .nav-links,
+      .nav-actions .btn-secondary{
+        display:none;
+      }
+
+      .menu-toggle{
+        display:grid;
+        place-items:center;
+      }
+
+      .nav.open .nav-links{
+        display:flex;
+        position:absolute;
+        top:84px;
+        left:4%;
+        right:4%;
+        flex-direction:column;
+        gap:18px;
+        padding:24px;
+        border-radius:24px;
+        background:rgba(14,14,17,.96);
+        border:1px solid rgba(255,255,255,.08);
+        box-shadow:var(--shadow);
+      }
+
+      .hero-left{
+        padding:34px 24px;
+      }
+
+      .hero-bottom,
+      .hero-visual-bottom,
+      .hero-points,
+      .form-row{
+        grid-template-columns:1fr;
+      }
+
+      .services-grid{
+        grid-template-columns:1fr;
+      }
+
+      .service-card.large,
+      .service-card.small{
+        grid-column:span 1;
+        min-height:auto;
+      }
+
+      .gallery-grid{
+        grid-template-columns:1fr;
+        grid-auto-rows:260px;
+      }
+
+      .gallery-item.large{
+        grid-row:span 1;
+      }
+    }
+
+    @media (max-width: 640px){
+      .section{
+        padding:86px 0;
+      }
+
+      .hero{
+        padding-top:36px;
+      }
+
+      .section-head h2,
+      .cta-copy h2{
+        line-height:1;
+      }
+
+      .hero-title{
+        font-size:3.25rem;
+      }
+
+      .hero-stat-band{
+        grid-template-columns:1fr;
+      }
+
+      .trust-wrap,
+      .why-grid{
+        grid-template-columns:1fr;
+      }
+
+      .cta-wrap,
+      .contact-panel,
+      .contact-form-shell,
+      .rating-panel,
+      .process-intro,
+      .service-card{
+        padding:28px 22px;
+      }
+
+      .btn{
+        width:100%;
+      }
+
+      .hero-cta{
+        flex-direction:column;
+      }
+
+      .nav-actions .btn-primary{
+        display:none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" id="nav">
+        <a href="#top" class="brand">
+          <div class="brand-badge">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/412889090_1072758670371126_126764744839879649_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=LLklr1bJHrsQ7kNvwFZG9Wd&_nc_oc=AdoyCOwDcuJOvMqB34glS7rVmt_ibKIBjEiR7W5NEXy0R-roUzNCp0N_AjxY9kGYux4&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=D-UHyjDDJrLIIKHMa_xXzg&_nc_ss=7a30f&oh=00_AfyOqKLnP6jqBN5hSd-2_J-a9NSgIny5NgDRQNRjexx0IQ&oe=69C2E6B1" alt="Vijfsterrenhuis Bouw logo">
+          </div>
+          <div class="brand-text">
+            <strong>Vijfsterrenhuis Bouw</strong>
+            <span>Ramen, deuren & professionele montage</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#diensten">Diensten</a></li>
+          <li><a href="#werkwijze">Werkwijze</a></li>
+          <li><a href="#projecten">Projecten</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a class="btn btn-secondary" href="mailto:vijfsterrenhuis@gmail.com">E-mail</a>
+          <a class="btn btn-primary" href="tel:+31618587222">Vraag offerte aan</a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Menu openen">☰</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-left reveal">
+            <div class="hero-top">
+              <div class="eyebrow">Hoogwaardige kozijnen & deuren uit Polen</div>
+              <h1 class="hero-title">
+                Premium <span class="accent">ramen en deuren</span><br>
+                voor een woning met uitstraling
+              </h1>
+              <p class="hero-text">
+                Vijfsterrenhuis Bouw levert hoogwaardige PVC ramen, kunststof deuren en aluminium deuren,
+                geproduceerd in Polen met gerenommeerde profielen zoals <strong>Aluplast</strong>, <strong>Gealan</strong>,
+                <strong>Veka</strong> en andere bewezen topmerken. Wij combineren een luxe uitstraling,
+                sterke isolatie, nette afwerking en betrouwbare montage in Nederland.
+              </p>
+
+              <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Ontvang een vrijblijvende offerte</a>
+                <a href="#projecten" class="btn btn-secondary">Bekijk onze realisaties</a>
+              </div>
+
+              <div class="hero-points">
+                <div class="hero-point">
+                  <strong>Topkwaliteit profielen</strong>
+                  <span>Wij werken met bewezen systemen die bekendstaan om isolatie, duurzaamheid en strakke afwerking.</span>
+                </div>
+                <div class="hero-point">
+                  <strong>Netjes gemonteerd</strong>
+                  <span>Niet alleen een goed product, maar ook een montage die klopt tot in de details.</span>
+                </div>
+                <div class="hero-point">
+                  <strong>Heldere communicatie</strong>
+                  <span>Eerlijk advies, duidelijke afspraken en een servicegerichte aanpak van begin tot eind.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-bottom">
+              <div class="hero-mini-card">
+                <small>Waarom klanten voor ons kiezen</small>
+                <p>
+                  Omdat zij geen standaard oplossing zoeken, maar een partner die begrijpt dat ramen en deuren
+                  niet alleen functioneel moeten zijn — ze moeten de uitstraling van een woning versterken.
+                </p>
+              </div>
+
+              <div class="hero-stat-band">
+                <div class="hero-stat">
+                  <strong data-count="100">0</strong>
+                  <span>Focus op afwerking</span>
+                </div>
+                <div class="hero-stat">
+                  <strong data-count="5">0</strong>
+                  <span>Sterren service</span>
+                </div>
+                <div class="hero-stat">
+                  <strong data-count="24">0</strong>
+                  <span>Snelle reactie</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-right reveal">
+            <div class="hero-visual-main">
+              <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/586396116_1582391322741189_2062725411054571249_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=OTQgEG2uYyIQ7kNvwGu8eNQ&_nc_oc=AdpxWm5fNuAXSYImAFfb5jzpWyeBpfC5v3ZUkX4MDE5K0Z4sanDDjp0MlXDcLLJ1p_U&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=6o1to1SEN6KejsgsHSvKbQ&_nc_ss=7a30f&oh=00_AfzUoT_xX65Iu05KXgCGML-KICVOXPwtVyiTZvsfOWiaew&oe=69C2EAB9" alt="Project van Vijfsterrenhuis Bouw">
+              <div class="floating-label">
+                <strong>Elegantie, veiligheid en comfort</strong>
+                <span>Oplossingen die visueel sterk ogen én dagelijks perfect functioneren.</span>
+              </div>
+            </div>
+
+            <div class="hero-visual-bottom">
+              <div class="info-card">
+                <h3>Wat wij leveren</h3>
+                <ul class="info-list">
+                  <li>PVC ramen met sterke isolatiewaarden</li>
+                  <li>Voordeuren en buitendeuren met uitstraling</li>
+                  <li>Aluminium deuren voor moderne woningen</li>
+                  <li>Oplossingen op maat voor renovatie en nieuwbouw</li>
+                </ul>
+              </div>
+
+              <div class="contact-card">
+                <h3>Direct contact</h3>
+                <div class="contact-lines">
+                  <div class="contact-line">
+                    <span>Telefoon</span>
+                    <strong>+31 6 18587222</strong>
+                  </div>
+                  <div class="contact-line">
+                    <span>E-mail</span>
+                    <strong>vijfsterrenhuis@gmail.com</strong>
+                  </div>
+                  <div class="contact-line">
+                    <span>Locatie</span>
+                    <strong>Lelystad, Netherlands</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-bar">
+          <div class="trust-wrap reveal">
+            <div class="trust-item">
+              <strong>PVC ramen</strong>
+              <span>Voor klanten die comfort, energiebesparing en een verzorgde uitstraling belangrijk vinden.</span>
+            </div>
+            <div class="trust-item">
+              <strong>Aluminium deuren</strong>
+              <span>Minimalistisch, modern en stevig — ideaal voor een luxe en tijdloze uitstraling.</span>
+            </div>
+            <div class="trust-item">
+              <strong>Productie in Polen</strong>
+              <span>Bewezen kwaliteit met sterke prijs-kwaliteitverhouding en aandacht voor detail.</span>
+            </div>
+            <div class="trust-item">
+              <strong>Montage in Nederland</strong>
+              <span>Correct geplaatst, netjes afgewerkt en geleverd met een professionele aanpak.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="diensten">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Diensten</div>
+            <h2>Geen standaard kozijnen, maar oplossingen die de hele woning optillen</h2>
+          </div>
+          <p>
+            Wij richten ons op klanten die méér willen dan alleen een nieuw raam of een nieuwe deur.
+            Het gaat om comfort, isolatie, veiligheid én een uitstraling die direct zichtbaar is.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card large reveal">
+            <span class="service-number">01 / PVC ramen</span>
+            <h3>Hoogwaardige PVC ramen met sterke profielen en nette afwerking</h3>
+            <p>
+              Onze PVC ramen worden geproduceerd met kwalitatieve systemen van onder andere Aluplast,
+              Gealan en Veka. Dat betekent een moderne uitstraling, goede isolatie, duurzaamheid en
+              een afwerking die past bij zowel klassieke als moderne woningen.
+            </p>
+            <div class="service-tags">
+              <span>Aluplast</span>
+              <span>Gealan</span>
+              <span>Veka</span>
+              <span>Energiezuinig</span>
+              <span>Onderhoudsarm</span>
+            </div>
+          </article>
+
+          <article class="service-card large reveal">
+            <span class="service-number">02 / Deuren</span>
+            <h3>Voordeuren en aluminium deuren die veiligheid combineren met luxe uitstraling</h3>
+            <p>
+              Een deur bepaalt de eerste indruk van een woning. Daarom leveren wij oplossingen die
+              niet alleen stevig en veilig zijn, maar ook visueel krachtig. Van moderne aluminium deuren
+              tot stijlvolle entreedeuren die direct klasse uitstralen.
+            </p>
+            <div class="service-tags">
+              <span>Modern design</span>
+              <span>Stevige constructie</span>
+              <span>Strakke lijnen</span>
+              <span>Luxe uitstraling</span>
+            </div>
+          </article>
+
+          <article class="service-card small reveal">
+            <span class="service-number">03 / Advies</span>
+            <h3>Eerlijk en praktisch advies</h3>
+            <p>
+              Wij denken mee over stijl, profielkeuze, uitstraling en de beste oplossing voor uw woning.
+            </p>
+          </article>
+
+          <article class="service-card small reveal">
+            <span class="service-number">04 / Maatwerk</span>
+            <h3>Passend bij de woning</h3>
+            <p>
+              Elke aanvraag is anders. Daarom leveren wij oplossingen op maat, afgestemd op uw wensen.
+            </p>
+          </article>
+
+          <article class="service-card small reveal">
+            <span class="service-number">05 / Montage</span>
+            <h3>Professioneel geplaatst</h3>
+            <p>
+              Correcte montage is net zo belangrijk als het product zelf. Wij zorgen voor een nette uitvoering.
+            </p>
+          </article>
+
+          <article class="service-card small reveal">
+            <span class="service-number">06 / Renovatie</span>
+            <h3>Ook ideaal voor vernieuwing</h3>
+            <p>
+              Perfect voor klanten die hun woning willen moderniseren en direct meer waarde willen creëren.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="werkwijze">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Werkwijze</div>
+            <h2>Een traject dat duidelijk voelt, professioneel oogt en vertrouwen geeft</h2>
+          </div>
+          <p>
+            Wie investeert in nieuwe ramen of deuren wil geen chaos, onduidelijkheid of halve communicatie.
+            Daarom houden wij het proces overzichtelijk, persoonlijk en netjes.
+          </p>
+        </div>
+
+        <div class="process-wrap">
+          <div class="process-intro reveal">
+            <h3>Van eerste contact tot eindresultaat</h3>
+            <p>
+              Wij geloven dat premium service niet alleen zichtbaar is in het product, maar in elk contactmoment.
+              Van aanvraag tot oplevering draait het om helderheid, respect voor de woning en focus op kwaliteit.
+            </p>
+            <a href="#contact" class="btn btn-primary">Plan een aanvraag</a>
+          </div>
+
+          <div class="process-list">
+            <div class="process-step reveal">
+              <div class="step-num">01</div>
+              <div>
+                <h4>Persoonlijk contact en inventarisatie</h4>
+                <p>
+                  We luisteren eerst goed naar uw wensen. Gaat het om uitstraling, betere isolatie, een modernere
+                  entree of complete vervanging? Op basis daarvan denken wij mee over de beste oplossing.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num">02</div>
+              <div>
+                <h4>Advies over type, stijl en profiel</h4>
+                <p>
+                  Niet iedere woning vraagt om dezelfde aanpak. Daarom kijken wij naar het type woning, de gewenste
+                  uitstraling en het niveau van afwerking dat u zoekt. Zo krijgt u een voorstel dat echt past.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num">03</div>
+              <div>
+                <h4>Heldere offerte zonder vaag gedoe</h4>
+                <p>
+                  U ontvangt een duidelijke offerte, zodat u vooraf weet waar u aan toe bent. Geen rommelig proces,
+                  maar transparantie en vertrouwen vanaf het begin.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num">04</div>
+              <div>
+                <h4>Productie en voorbereiding</h4>
+                <p>
+                  De gekozen ramen of deuren worden zorgvuldig geproduceerd met kwalitatieve materialen en systemen.
+                  Ondertussen stemmen we alles goed af voor een soepele levering en montage.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num">05</div>
+              <div>
+                <h4>Montage met aandacht voor detail</h4>
+                <p>
+                  Een mooi product verdient een nette plaatsing. Daarom zorgen wij voor een verzorgde montage die niet
+                  alleen functioneel klopt, maar ook esthetisch sterk oogt in het geheel van de woning.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-step reveal">
+              <div class="step-num">06</div>
+              <div>
+                <h4>Een eindresultaat waar u iedere dag plezier van heeft</h4>
+                <p>
+                  Uiteindelijk draait het om het gevoel wanneer u naar uw woning kijkt: strakker, moderner, beter
+                  afgewerkt en waardevoller. Dat is precies waar wij voor gaan.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projecten">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Projecten</div>
+            <h2>Werk dat direct laat zien wat uitstraling en kwaliteit samen kunnen doen</h2>
+          </div>
+          <p>
+            Hieronder ziet u een selectie van projecten en realisaties. De focus ligt telkens op een verzorgd
+            eindbeeld, sterke materialen en een woning die zichtbaar aan klasse wint.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item large reveal">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/586396116_1582391322741189_2062725411054571249_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=OTQgEG2uYyIQ7kNvwGu8eNQ&_nc_oc=AdpxWm5fNuAXSYImAFfb5jzpWyeBpfC5v3ZUkX4MDE5K0Z4sanDDjp0MlXDcLLJ1p_U&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=6o1to1SEN6KejsgsHSvKbQ&_nc_ss=7a30f&oh=00_AfzUoT_xX65Iu05KXgCGML-KICVOXPwtVyiTZvsfOWiaew&oe=69C2EAB9" alt="Realisatie 1">
+            <div class="gallery-caption">
+              <strong>Strakke afwerking</strong>
+              <span>Een project waarbij uitstraling, symmetrie en nette montage centraal stonden.</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal">
+            <img src="https://scontent.fgrq1-2.fna.fbcdn.net/v/t39.30808-6/626008433_1641967310116923_8536396015911661778_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=13d280&_nc_ohc=R3VB4TqUMQ4Q7kNvwFioPw6&_nc_oc=AdoX313tRUg1vDBR9pLe0FIke_l0gpYEu5j4Qhu2I8o2h0Cbdi0f1yL_6fjZpYbz4V8&_nc_zt=23&_nc_ht=scontent.fgrq1-2.fna&_nc_gid=oslIpUkY4Jdtrg3zF2fLyQ&_nc_ss=7a30f&oh=00_AfxDt35NyklVuYNCd564dMLn7exVkJOxeJ4m8d47VmU9nA&oe=69C2B995" alt="Realisatie 2">
+            <div class="gallery-caption">
+              <strong>Moderne lijnen</strong>
+              <span>Voor klanten die houden van een rustige, luxe en eigentijdse uitstraling.</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/625846903_1641967720116882_1142980895360878822_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=13d280&_nc_ohc=2_I1gRAtV6wQ7kNvwHsGC1k&_nc_oc=AdqPZBmrjJS7CDNHuyuUj2IoK-i_rZA_PCeimzH5F5lO3cbP_lCrFY0mzCkJ-VQ3XAs&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=gbuyz0GzHKiNpxy5j1X8Hg&_nc_ss=7a30f&oh=00_AfwvoAAcDWGy61RoN9RIMTQEXKtyKgIj6au7KF4dhVonbw&oe=69C2E07C" alt="Realisatie 3">
+            <div class="gallery-caption">
+              <strong>Visueel sterk resultaat</strong>
+              <span>Een verzorgde upgrade die direct invloed heeft op het totaalbeeld van de woning.</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/642842328_1664005124579808_3345110923100976213_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=blg_2zMAkv0Q7kNvwEdD4Ks&_nc_oc=AdqFSr7wWRYQA-mGEDbGCNwkTpdB7NVcyDtKyt8DH79awWZUEYR0V63Asv1ctS6By-Q&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=tv0X3bXyIzzYbtMcFcxPzw&_nc_ss=7a30f&oh=00_AfzKsg8ZyD_Kgdb0TvjxAvyWGyu3-kFrGOnO2C7vPCzj2A&oe=69C2DA0C" alt="Realisatie 4">
+            <div class="gallery-caption">
+              <strong>Netjes gemonteerd</strong>
+              <span>Afwerking en plaatsing maken het verschil tussen gewoon goed en echt premium.</span>
+            </div>
+          </div>
+
+          <div class="gallery-item reveal">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/648730731_1669604844019836_8627981499357848924_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=NmxuyCInDD8Q7kNvwEJhtVG&_nc_oc=Adp2ljLoKUEUlkcDCjsrld9zZhTYbSRyydDE-z-8lE3ewzTtGBh9PEdC1Vo7nKYX6Mw&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=PpWitqNXOMvjWWo3ACcxVA&_nc_ss=7a30f&oh=00_Afz48TdqTbTFv1pg40nYzzkJlmXnp8c2fDYEQgLcE8_8YA&oe=69C2C5AF" alt="Realisatie 5">
+            <div class="gallery-caption">
+              <strong>Comfort en uitstraling</strong>
+              <span>Niet alleen mooier aan de buitenkant, maar ook prettiger in dagelijks gebruik.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Waarom Vijfsterrenhuis Bouw</div>
+            <h2>Omdat een woning pas echt compleet voelt wanneer alles klopt</h2>
+          </div>
+          <p>
+            De juiste ramen en deuren doen veel meer dan een opening afsluiten. Ze beïnvloeden de eerste indruk,
+            het wooncomfort, de energiebeleving en het niveau van de hele woning.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <div class="why-icon">01</div>
+            <h3>Luxe uitstraling</h3>
+            <p>
+              Een sterke voordeur of strak raamprofiel geeft direct een verzorgder, moderner en waardevoller beeld.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon">02</div>
+            <h3>Kwaliteit in materiaalkeuze</h3>
+            <p>
+              Wij werken met bekende systemen en bewezen merken die vertrouwen geven op lange termijn.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon">03</div>
+            <h3>Goede prijs-kwaliteit</h3>
+            <p>
+              Productie in Polen maakt het mogelijk om sterke kwaliteit te leveren tegen een interessante prijs.
+            </p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon">04</div>
+            <h3>Servicegerichte aanpak</h3>
+            <p>
+              Wij willen dat klanten niet alleen tevreden zijn over het product, maar over de hele ervaring.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Klantreacties</div>
+            <h2>Een luxe resultaat valt meteen op — en dat horen we terug van klanten</h2>
+          </div>
+          <p>
+            Goede reacties ontstaan niet toevallig. Ze zijn het gevolg van duidelijke communicatie,
+            nette uitvoering en een eindresultaat dat zichtbaar verschil maakt.
+          </p>
+        </div>
+
+        <div class="testimonials-wrap">
+          <aside class="rating-panel reveal">
+            <h3>Vertrouwen begint met ervaring</h3>
+            <div class="rating-score">5.0</div>
+            <div class="stars">★★★★★</div>
+            <p>
+              Klanten waarderen vooral de nette afwerking, de uitstraling van het eindresultaat en het gevoel
+              dat er echt wordt meegedacht in plaats van alleen iets verkocht.
+            </p>
+          </aside>
+
+          <div class="review-list">
+            <article class="review reveal">
+              <div class="review-top">
+                <div class="review-author">
+                  <strong>R. de Vries</strong>
+                  <span>Lelystad</span>
+                </div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <p>
+                “Wij wilden iets dat modern en strak oogde, maar ook degelijk aanvoelde. Dat is precies wat we hebben gekregen.
+                De woning ziet er direct luxer uit en alles is netjes afgewerkt. Je merkt dat er oog is voor detail.”
+              </p>
+            </article>
+
+            <article class="review reveal">
+              <div class="review-top">
+                <div class="review-author">
+                  <strong>M. Kowalska</strong>
+                  <span>Almere</span>
+                </div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <p>
+                “Heel fijn contact gehad vanaf het begin. Er werd goed uitgelegd wat de mogelijkheden waren en het resultaat is echt mooi.
+                Vooral de deur geeft nu veel meer uitstraling aan het huis. Absoluut tevreden.”
+              </p>
+            </article>
+
+            <article class="review reveal">
+              <div class="review-top">
+                <div class="review-author">
+                  <strong>J. van den Berg</strong>
+                  <span>Zwolle</span>
+                </div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <p>
+                “We zochten kwaliteit zonder dat het goedkoop moest ogen. Bij Vijfsterrenhuis Bouw kregen we precies dat gevoel.
+                Sterke ramen, nette montage en een service waarbij afspraken gewoon worden nagekomen.”
+              </p>
+            </article>
+
+            <article class="review reveal">
+              <div class="review-top">
+                <div class="review-author">
+                  <strong>A. Nowak</strong>
+                  <span>Dronten</span>
+                </div>
+                <div class="stars">★★★★★</div>
+              </div>
+              <p>
+                “Wat voor ons belangrijk was, was vertrouwen en een professioneel resultaat. De communicatie verliep prettig
+                en het eindbeeld is echt klasse. Onze gevel oogt rustiger, moderner en veel verzorgder.”
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-wrap reveal">
+          <div class="cta-grid">
+            <div class="cta-copy">
+              <div class="eyebrow">Vrijblijvende aanvraag</div>
+              <h2>Klaar om uw woning een sterkere uitstraling te geven?</h2>
+              <p>
+                Wilt u weten welke ramen of deuren het beste passen bij uw woning? Neem contact op voor een vrijblijvende
+                aanvraag. Wij denken met u mee over uitstraling, materiaalkeuze en de oplossing die het mooiste resultaat geeft.
+              </p>
+              <div class="cta-actions">
+                <a href="tel:+31618587222" class="btn btn-primary">Bel direct</a>
+                <a href="mailto:vijfsterrenhuis@gmail.com" class="btn btn-secondary">Stuur een e-mail</a>
+              </div>
+            </div>
+
+            <div class="cta-box">
+              <h3>Wat u van ons mag verwachten</h3>
+              <ul>
+                <li>Duidelijke communicatie en nette opvolging</li>
+                <li>Hoogwaardige ramen en deuren met sterke uitstraling</li>
+                <li>Oplossingen op maat voor renovatie of nieuwbouw</li>
+                <li>Professionele montage en verzorgde afwerking</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow">Contact</div>
+            <h2>Neem contact op voor uw ramen, deuren of een vrijblijvende offerte</h2>
+          </div>
+          <p>
+            Beschrijf kort uw project of wensen. U kunt ook direct bellen of mailen. We reageren snel en denken graag met u mee.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-panel reveal">
+            <h3>Contactgegevens</h3>
+            <p>
+              Vijfsterrenhuis Bouw richt zich op klanten die op zoek zijn naar kwaliteit, uitstraling en een betrouwbare uitvoering.
+              Van eerste aanvraag tot eindresultaat staan service en een nette afwerking centraal.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card-item">
+                <span>Bedrijfsnaam</span>
+                <strong>Vijfsterrenhuis Bouw</strong>
+              </div>
+
+              <div class="contact-card-item">
+                <span>Telefoon</span>
+                <strong><a href="tel:+31618587222">+31 6 18587222</a></strong>
+              </div>
+
+              <div class="contact-card-item">
+                <span>E-mail</span>
+                <strong><a href="mailto:vijfsterrenhuis@gmail.com">vijfsterrenhuis@gmail.com</a></strong>
+              </div>
+
+              <div class="contact-card-item">
+                <span>Locatie</span>
+                <strong>Lelystad, Netherlands</strong>
+              </div>
+            </div>
+
+            <div class="contact-note">
+              Wilt u liever snel schakelen? Dan is bellen meestal het snelst. U kunt ook direct een e-mail sturen
+              met foto’s of een korte omschrijving van uw woning of project.
+            </div>
+          </div>
+
+          <div class="contact-form-shell reveal">
+            <h3>Vraag eenvoudig een offerte aan</h3>
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Naam</label>
+                  <input type="text" id="name" name="name" placeholder="Uw naam" required>
+                </div>
+                <div class="field">
+                  <label for="phone">Telefoonnummer</label>
+                  <input type="text" id="phone" name="phone" placeholder="+31 ...">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="email">E-mailadres</label>
+                  <input type="email" id="email" name="email" placeholder="uwmail@voorbeeld.nl" required>
+                </div>
+                <div class="field">
+                  <label for="city">Plaats</label>
+                  <input type="text" id="city" name="city" placeholder="Bijv. Lelystad">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Bericht</label>
+                <textarea id="message" name="message" placeholder="Beschrijf kort wat u zoekt: nieuwe ramen, deuren, type woning, stijl of gewenste afwerking." required></textarea>
+              </div>
+
+              <div class="form-submit">
+                <button type="submit" class="btn btn-primary">Verstuur aanvraag</button>
+                <span class="form-status" id="formStatus">Het formulier opent uw e-mailprogramma met ingevulde gegevens.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-wrap">
+        <div class="footer-brand">
+          <div class="brand-badge">
+            <img src="https://scontent.fgrq1-1.fna.fbcdn.net/v/t39.30808-6/412889090_1072758670371126_126764744839879649_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=LLklr1bJHrsQ7kNvwFZG9Wd&_nc_oc=AdoyCOwDcuJOvMqB34glS7rVmt_ibKIBjEiR7W5NEXy0R-roUzNCp0N_AjxY9kGYux4&_nc_zt=23&_nc_ht=scontent.fgrq1-1.fna&_nc_gid=D-UHyjDDJrLIIKHMa_xXzg&_nc_ss=7a30f&oh=00_AfyOqKLnP6jqBN5hSd-2_J-a9NSgIny5NgDRQNRjexx0IQ&oe=69C2E6B1" alt="Vijfsterrenhuis Bouw logo">
+          </div>
+          <div class="footer-text">
+            <strong style="display:block;color:#fff;margin-bottom:4px;">Vijfsterrenhuis Bouw</strong>
+            Hoogwaardige PVC ramen en aluminium deuren uit Polen, geleverd met oog voor kwaliteit en uitstraling.
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#diensten">Diensten</a>
+          <a href="#werkwijze">Werkwijze</a>
+          <a href="#projecten">Projecten</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        nav.classList.toggle('open');
+      });
+    }
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+      });
+    });
+
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    const counters = document.querySelectorAll('[data-count]');
+    let countersStarted = false;
+
+    function animateCounters(){
+      if(countersStarted) return;
+      countersStarted = true;
+
+      counters.forEach(counter => {
+        const target = Number(counter.getAttribute('data-count'));
+        let current = 0;
+        const duration = 1500;
+        const stepTime = Math.max(20, Math.floor(duration / target));
+
+        const timer = setInterval(() => {
+          current += 1;
+          counter.textContent = current;
+
+          if(current >= target){
+            clearInterval(timer);
+            if(target === 100){
+              counter.textContent = '100%';
+            } else if(target === 24){
+              counter.textContent = '24h';
+            } else {
+              counter.textContent = target;
+            }
+          }
+        }, stepTime);
+      });
+    }
+
+    const heroStats = document.querySelector('.hero-stat-band');
+    if(heroStats){
+      const statsObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            animateCounters();
+          }
+        });
+      }, { threshold: 0.45 });
+
+      statsObserver.observe(heroStats);
+    }
+
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+
+    if(contactForm){
+      contactForm.addEventListener('submit', function(e){
+        e.preventDefault();
+
+        const name = document.getElementById('name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const city = document.getElementById('city').value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        const subject = encodeURIComponent('Offerteaanvraag via website - Vijfsterrenhuis Bouw');
+        const body = encodeURIComponent(
+`Naam: ${name}
+Telefoon: ${phone}
+E-mail: ${email}
+Plaats: ${city}
+
+Bericht:
+${message}`
+        );
+
+        window.location.href = `mailto:vijfsterrenhuis@gmail.com?subject=${subject}&body=${body}`;
+        formStatus.textContent = 'Uw e-mailprogramma wordt geopend met uw aanvraag.';
+      });
+    }
+  </script>
+</body>
+</html>
